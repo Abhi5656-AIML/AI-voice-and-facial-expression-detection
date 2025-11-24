@@ -1,0 +1,27 @@
+# renderrequirements.txt - Render-ready requirements for Python 3.13+
+Flask==2.3.3
+Flask-CORS==4.0.0
+gunicorn==21.2.0
+
+# PyTorch / torchaudio wheels compatible with cp313
+torch==2.9.0
+torchaudio==2.9.0
+
+transformers==4.33.2
+
+# numpy / scipy for python 3.13
+numpy==2.1.0
+scipy==1.14.1
+
+# Audio / signal processing
+librosa==0.10.2
+soundfile==0.12.1
+
+# Use OpenCV headless on server
+opencv-python-headless==4.8.1.78
+
+# Pin Pillow to prebuilt wheel to avoid sdist build errors
+Pillow==9.5.0
+
+ultralytics==8.0.196
+requests==2.31.0
